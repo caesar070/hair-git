@@ -1,0 +1,148 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/* Header */
+header {
+    background: rgb(41, 40, 40);
+    color: white;
+}
+.hold-both {
+    display: flex;
+    padding-top: 1rem;
+}
+.hold-both .header-top h2 {
+    margin-left: 1.5rem;
+}
+.hold-both .header-top span {
+    font-weight: 100;
+    font-size: large;
+}
+.header-icons {
+    margin-left: 63%;
+}
+.header-icons i {
+    padding: 6px;
+    cursor: pointer;
+}
+.header-icons i:hover {
+    color: rgb(0, 102, 255);
+}
+.under-header {
+    justify-items: center;
+}
+.under-header h3 {
+    margin-top: 3rem;
+    font-size:x-large;
+    margin-bottom: 0.8rem;
+}
+.under-header span {
+    color: rgb(0, 102, 255);
+}
+.under-header .lemon {
+    color: lime;
+}
+.under-header .input {
+    padding-top: 0.8rem;
+    padding-bottom: 2.3rem;
+}
+.under-header .input input {
+    /* padding: 10px 30px; */
+    padding: 10px 30px 10px 3px;
+    background: none;
+    color: white;
+    margin-top: 0.7rem;
+}
+.under-header .input button {
+    padding: 10px;
+    margin-left: 1rem;
+}
+/* End of header */
+
+/* main */
+main {
+    display: flex;
+    /* background: url(../resources/images/shari-sirotnak-ajzbkcRy-wU-unsplash.jpg); */
+    background-size: cover;
+    /* backdrop-filter: 200; */
+    padding: 3rem;
+    gap: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+main::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url(../resources/images/shari-sirotnak-ajzbkcRy-wU-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    filter: blur(10px);
+    z-index: -1;
+
+    
+}
+.fist-row {
+    padding-left: 3rem;
+    /* gap: 15px; */
+}
+.fist-row .one-row p {
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+.fist-row .one-row figure {
+    border: 5.5px solid white;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 5px 3px;
+}
+
+.second-row .one-row figure {
+    border: 5.5px solid white;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 5px 3px;
+}
+.second-row .one-row p {
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.third-row .one-row figure {
+    border: 5.5px solid white;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 5px 3px;
+}
+.third-row .one-row p {
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+/* end of main */
+
+/* footer */
+footer {
+    background: rgb(41, 40, 40);
+    color: white;
+    justify-items: center;
+    padding-top: 1rem;
+    padding-bottom: 10px;
+}
+.footer-icons i {
+    padding: 6px;
+    cursor: poinzter;
+    margin-bottom: 0.5rem;
+    cursor:pointer;
+}
+.footer-icons i:hover {
+    color: rgb(0, 102, 255);
+}
+/* footer p {
+    margin-bottom: ;
+} */
+/* end of footer */

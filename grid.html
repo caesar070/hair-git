@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.grid-container div {
+    background: rgb(43, 255, 0);
+    border: 2px solid black;
+    color: rgb(0, 0, 0);
+    align-content: center;
+}
+.grid-container {
+    gap: 1rem;
+    display: grid;
+    grid-template-columns: 150px 1fr 1fr 1fr 1fr;
+    grid-template-rows: 150px 150px 150px 150px;
+}
+
+.grid-container .grid-items1 {
+    grid-column: 1 / 6;
+}
+ .grid-container .grid-items2 {
+    grid-row: 2 /4;
+}
+.grid-container .grid-items3 {
+    grid-column: 2 / 6; 
+}
+.grid-container .grid-items4 {
+    grid-column: 2 / 4;
+}
+.grid-container .grid-items5 {
+    grid-column: 4 /6;
+}
+.grid-container .grid-items6 {
+    grid-column: 1 / 6;
+}
+
+</style>
+<body>
+    <div class="grid-container">
+        <div class="grid-items1">Haeder</div>
+        <div class="grid-items2">Side Bar</div>
+        <div class="grid-items3">Content 1</div>
+        <div class="grid-items4">Content 2</div>
+        <div class="grid-items5">Content 3</div>
+        <div class="grid-items6">Footer</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* HEADER */
+header {
+    background: rgb(11, 11, 34);
+    color: white;
+    display: flex;
+    padding-top: 13px;
+    padding-bottom: 10px;
+}
+header h1 {
+    font-size: x-large;
+    margin-left: 2rem;
+}
+.header-input input {
+    margin-left: 1.5rem;
+    padding: 6px 350px 6px 5px;
+}
+.header-input i {
+    cursor: pointer;
+    margin-left: 0.7rem;
+    margin-top: 3px;
+}
+ul {
+    display: flex;
+    margin-left: 7%;
+    gap: 15px;
+    margin-top: 4px;
+}
+ul li {
+    list-style: none;
+}
+ul li a {
+    text-decoration: none;
+    color: white;
+}
+ul li a:hover {
+    color: rgb(179, 176, 176);
+}
+/* END OF HEADER */
+
+/* MAIN */
+main {
+    display: flex;
+    margin-top: 2rem;
+    margin-left: 11rem;
+}
+.main-watch {
+    margin-right: 2.5rem;
+}
+.main-watch img {
+    border-radius: 6px;
+}
+.other-watch {
+    gap: 10px;
+}
+.main-content {
+    /* border: 1px solid black; */
+    margin-right: 13rem;
+    border-radius: 6px;
+    /* padding: 2rem 2rem 0px 2rem; */
+    padding-top: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    box-shadow: 0 0 15px 1px rgb(218, 216, 216);
+}
+.main-content .main-start h1 {
+    font-size: 40px;
+    margin-bottom: 1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* font-weight: 900; */
+}
+.main-content .main-start p {
+    font-weight: 600;
+    padding-bottom: 7px;
+}
+.main-content .content-price {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+    margin-bottom: 17px;
+}
+.main-content .content-price pre {
+    text-decoration: line-through;
+    color: rgb(138, 136, 136);
+}
+.main-content .content-price p {
+     /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+     font-weight: 600;
+     /* font-size: 20px;
+     padding-bottom: 2px; */
+}
+.main-content .content-rate {
+    margin-top: 23px;
+    margin-bottom: 7px;
+}
+.main-content .content-rate i {
+    color: yellow;
+    /* box-shadow: 0px, 0px, 10px, 10px black; */
+}
+.main-content .content-quantity button {
+    background: rgb(11, 11, 34);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.main-content .content-quantity input {
+    padding: 1px 0px 1px 0px;
+    border: 1px solid rgb(214, 212, 212);
+}
+.main-content .btn {
+    margin-top: 13px;
+}
+.main-content .btn button {
+    padding: 10px 179px;
+    background: rgb(11, 11, 34);
+    color: white;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.main-content .content-promo {
+    background: rgba(228, 226, 226, 0.356);
+    margin-top: 1.5rem;
+    border: 2px solid rgba(216, 213, 213, 0.418);
+    justify-items: center;
+    border-radius: 8px;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+.main-content .content-promo h2 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(11, 11, 34);
+    font-size: x-large;
+    margin-bottom: 0.7rem;
+}
+/* .main-content .content-promo p {
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    align-content: center;
+} */
+.main-content .content-promo button {
+    background: rgb(11, 11, 34);
+    color: white;
+    padding: 7px 17px;
+    margin-left: 10rem;
+    margin-top: 0.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+/* END OF MAIN */
